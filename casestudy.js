@@ -867,6 +867,82 @@ const projectData = [
       { name: "CSS3", logo: "/images/css.svg" },
     ],
   },
+  {
+    id: "sportra-afrika",
+    title: "The SportRa Afrika Web Application Project",
+    industry: "Sports (SportsTech)",
+    industryIcon: "sport",
+    shortDescription:
+      "SportRa Afrika is a MERN-based a scalable, feature-rich sports statistics and analytics web application that provides comprehensive performance insights, real-time data visualization, and personalized analysis tools, enhancing user engagement for players, coaches, scorers, analysts, and fans across various sports.",
+    video: "/images/sportra-afrika-proj-long.mp4",
+    duration: "3 Months",
+    launched: "August 2026 (MVP)",
+    laptopImage: "/images/sportra-afrika-laptop.webp",
+    projectOverview:
+      "The goal of this project is to develop a scalable, feature-rich sports statistics and analytics web application that provides comprehensive performance insights, real-time data visualization, and personalized analysis tools, enhancing user engagement for players, coaches, scorers, analysts, and fans across various sports.",
+    features: [
+      "User Management",
+      "Interactive Dashboards",
+      "Game & Season Statistics",
+      "Performance Analysis & Comparison",
+      "Training & Practice Insights",
+      "Injury & Recovery Tracking",
+      "Game Highlights & Video Analysis",
+      "Team Management & Strategy Tools",
+      "Social & Community Features",
+      "Push Notifications & Alerts",
+      "Offline Statistics",
+    ],
+    challenges: [
+      {
+        heading: "Establishing Clear Product Scope During Early Development",
+        description:
+          "As the platform began development, defining the exact scope of the MVP was challenging. The project aimed to solve several problems around learner analytics, progress tracking, and assessment management, which meant there were many possible features to prioritize. Balancing what was essential for the first release while postponing more advanced analytics features required careful planning and continuous refinement.",
+      },
+      {
+        heading: "Coordinating Development Within A Growing Team",
+        description:
+          "With multiple contributors involved, including front-end developers joining at different stages and a UI/UX designer contributing to the visual direction, maintaining alignment across the team required efficient and consistent communication. Ensuring that everyone worked toward the same product vision while keeping development efficient was and is still an ongoing coordination challenge.",
+      },
+      {
+        heading: "Designing A Scalable Architecture From The Start",
+        description:
+          "Because the platform is intended to grow into a comprehensive learning analytics system, architectural decisions had to support long-term scalability. Structuring the codebase and database models in a way that would accommodate future features such as deeper analytics, expanded user roles, and additional integrations required thoughtful planning during early development.",
+      },
+    ],
+    solutions: [
+      {
+        heading: "Iterative Feature Prioritization Through Agile Sprints",
+        description:
+          "To manage the evolving scope, I proposed a structured Agile approach that emphasized iterative development. Features were broken down into manageable tasks and prioritized during sprint planning, allowing the team to focus on delivering the most critical functionality first while keeping room for future expansion.",
+      },
+      {
+        heading: "Structured Collaboration & Clear Development Roles",
+        description:
+          "In the effort of improving coordination, development tasks were organized and tracked throughout the sprint cycles. Regular communication in the Daily Scrum sessions and clearly defined responsibilities helped ensure that front-end, back-end, and design efforts remained aligned with the overall product roadmap. Currently, I am working alone to push the product forward from the MVP phase, so coordination and achieving seamless collaboration is not a challenge",
+      },
+      {
+        heading: "Modular & Scalable System Design",
+        description:
+          "The application architecture was designed with modularity in mind. I ensured we were keen to separate concerns across the client, server, and database layers and following standard MERN stack practices, the system remains flexible enough to accommodate future features without requiring major structural changes.",
+      },
+    ],
+    mobileImage: "/images/sportra-afrika-mobile.webp",
+    tabletImage: "/images/sportra-afrika-tablet.webp",
+    impact: [
+      "Even in its early stages, the platform has begun laying the foundation for a more data-driven approach to learning and assessment management. Structuring how assessment data is captured, categorized, and analyzed has enabled the system to create the groundwork for meaningful insights into both student performance and teacher activity. As the application continues to evolve, these analytics will support educators in identifying learning trends, monitoring engagement, and making more informed instructional decisions. Ultimately, the project aims to improve transparency around learning outcomes while helping institutions, groups and individuals better understand how teaching and assessment practices influence student progress.",
+    ],
+    techStackDescription:
+      "The platform is built using a modern JavaScript stack designed for performance, scalability, and maintainability. The frontend is developed with React and Vite, enabling fast development workflows and a responsive user experience. On the backend, the system leverages Node.js with Express to handle API services and application logic, while MongoDB provides a flexible document-based database for storing assessment data, user activity, and analytics metrics. Together, this MERN-based architecture supports the gradual evolution of the application from a basic analytics dashboard into a fully featured learning management and analytics platform.",
+    techStack: [
+      { name: "MongoDB", logo: "/images/mongodb.svg" },
+      { name: "Express.js", logo: "/images/express.svg" },
+      { name: "React", logo: "/images/react.svg" },
+      { name: "Node.js", logo: "/images/node.svg" },
+      { name: "Vite", logo: "/images/vite.svg" },
+      { name: "CSS3", logo: "/images/css.svg" },
+    ],
+  },
 ];
 
 const populateCaseStudyPage = (projectId) => {
