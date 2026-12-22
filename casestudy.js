@@ -871,15 +871,15 @@ const projectData = [
     id: "sportra-afrika",
     title: "The SportRa Afrika Web Application Project",
     industry: "Sports (SportsTech)",
-    industryIcon: "sport",
+    industryIcon: "sports_and_outdoors",
     shortDescription:
       "SportRa Afrika is a MERN-based a scalable, feature-rich sports statistics and analytics web application that provides comprehensive performance insights, real-time data visualization, and personalized analysis tools, enhancing user engagement for players, coaches, scorers, analysts, and fans across various sports.",
     video: "/images/sportra-afrika-proj-long.mp4",
-    duration: "3 Months",
+    duration: "5 Months",
     launched: "August 2026 (MVP)",
     laptopImage: "/images/sportra-afrika-laptop.webp",
     projectOverview:
-      "The goal of this project is to develop a scalable, feature-rich sports statistics and analytics web application that provides comprehensive performance insights, real-time data visualization, and personalized analysis tools, enhancing user engagement for players, coaches, scorers, analysts, and fans across various sports.",
+      "The goal of this project was to develop a scalable, feature-rich sports statistics and analytics web application that provides comprehensive performance insights, real-time data visualization, and personalized analysis tools, enhancing user engagement for players, coaches, scorers, analysts, and fans across various sports. SportRa Afrika was conceived as a centralized digital platform for collecting, managing, analysing, and presenting sports data, with an initial focus on Baseball, Softball, and Baseball5. The platform aims to bridge the gap between traditional sports scoring and modern data-driven performance analysis by making game statistics, player and team performance records, competition standings, and analytical insights more accessible and useful to different stakeholders within the sporting ecosystem. A key aspect of the project was simplifying the game-scoring process without compromising the depth and accuracy of the statistics collected. The application incorporates an interactive scoring interface, automated statistical calculations, live match updates, and tools for reviewing and correcting recorded plays. This enables scorers to manage games more efficiently while allowing other users to follow match progress and access relevant performance data. Beyond game-day scoring, SportRa Afrika provides a foundation for long-term sports performance tracking and analysis. By consolidating historical game data, player statistics, team records, and competition information, the platform creates opportunities for more informed decision-making, performance evaluation, talent identification, and strategic planning. The project initially involved a three-member team comprising a UI/UX Designer, a Front-End Developer, and myself as the Full-Stack Engineer. In addition to leading technical development, I also handled Scrum Master and Product Owner responsibilities, including stakeholder research, requirements gathering, and product backlog management. As the project progressed, team capacity changed, and I eventually took over the entire development lifecycle independently, handling implementation, testing, deployment, and post-deployment improvements.",
     features: [
       "User Management",
       "Interactive Dashboards",
@@ -895,45 +895,45 @@ const projectData = [
     ],
     challenges: [
       {
-        heading: "Establishing Clear Product Scope During Early Development",
+        heading: "Complex Sports Scoring and Statistical Logic",
         description:
-          "As the platform began development, defining the exact scope of the MVP was challenging. The project aimed to solve several problems around learner analytics, progress tracking, and assessment management, which meant there were many possible features to prioritize. Balancing what was essential for the first release while postponing more advanced analytics features required careful planning and continuous refinement.",
+          "Developing a scoring system that could accurately capture the different events and rules involved in Baseball, Softball, and Baseball5 was complex. Each sport has distinct scoring workflows, statistical requirements, and competition rules. The system also needed to automate statistical calculations while maintaining the flexibility to handle corrections and unusual game situations.",
       },
       {
-        heading: "Coordinating Development Within A Growing Team",
+        heading: "Unstable Team Capacity and Resource Constraints",
         description:
-          "With multiple contributors involved, including front-end developers joining at different stages and a UI/UX designer contributing to the visual direction, maintaining alignment across the team required efficient and consistent communication. Ensuring that everyone worked toward the same product vision while keeping development efficient was and is still an ongoing coordination challenge.",
+          "Team availability and consistency became a significant challenge during development. As team participation declined, responsibilities had to be redistributed, and I eventually became the sole engineer responsible for completing the project. This disrupted the initial development schedule and required several adjustments to sprint plans, priorities, and task allocation.",
       },
       {
-        heading: "Designing A Scalable Architecture From The Start",
+        heading: "Role-Based Access and Data Management",
         description:
-          "Because the platform is intended to grow into a comprehensive learning analytics system, architectural decisions had to support long-term scalability. Structuring the codebase and database models in a way that would accommodate future features such as deeper analytics, expanded user roles, and additional integrations required thoughtful planning during early development.",
+          "The platform needed to serve different stakeholders, including administrators, coaches, scorers, players, analysts, and fans. Each group required different levels of access and functionality, making authorization, data visibility, and management workflows important considerations.",
       },
     ],
     solutions: [
       {
-        heading: "Iterative Feature Prioritization Through Agile Sprints",
+        heading: "Modular Scoring Artchitecture",
         description:
-          "To manage the evolving scope, I proposed a structured Agile approach that emphasized iterative development. Features were broken down into manageable tasks and prioritized during sprint planning, allowing the team to focus on delivering the most critical functionality first while keeping room for future expansion.",
+          "I designed a modular scoring architecture with sport-specific configurations and automated statistical calculations. The scoring interface was simplified around intuitive actions, reducing the amount of manual data entry required from scorers. I also implemented play review and correction capabilities, including undo and redo functionality, to improve scoring accuracy and make it easier to recover from mistakes.",
       },
       {
-        heading: "Structured Collaboration & Clear Development Roles",
+        heading: "Agility and Adaptability",
         description:
-          "In the effort of improving coordination, development tasks were organized and tracked throughout the sprint cycles. Regular communication in the Daily Scrum sessions and clearly defined responsibilities helped ensure that front-end, back-end, and design efforts remained aligned with the overall product roadmap. Currently, I am working alone to push the product forward from the MVP phase, so coordination and achieving seamless collaboration is not a challenge",
+          "I reassessed the project backlog, prioritized essential features, and restructured the remaining work into manageable development milestones. Once working independently, I adopted a more focused and flexible execution plan, taking ownership of the entire development lifecycle. This improved continuity, reduced coordination overhead, and allowed development to progress more consistently through testing, deployment, and post-deployment improvements.",
       },
       {
-        heading: "Modular & Scalable System Design",
+        heading: "Tightly Enforced Role Based Access Control",
         description:
-          "The application architecture was designed with modularity in mind. I ensured we were keen to separate concerns across the client, server, and database layers and following standard MERN stack practices, the system remains flexible enough to accommodate future features without requiring major structural changes.",
+          "I implemented role-based access control (RBAC), defining permissions around the responsibilities of each user category. This provided controlled access to administrative functions, competition management, scoring tools, and performance information while maintaining a consistent user experience across the platform.",
       },
     ],
     mobileImage: "/images/sportra-afrika-mobile.webp",
     tabletImage: "/images/sportra-afrika-tablet.webp",
     impact: [
-      "Even in its early stages, the platform has begun laying the foundation for a more data-driven approach to learning and assessment management. Structuring how assessment data is captured, categorized, and analyzed has enabled the system to create the groundwork for meaningful insights into both student performance and teacher activity. As the application continues to evolve, these analytics will support educators in identifying learning trends, monitoring engagement, and making more informed instructional decisions. Ultimately, the project aims to improve transparency around learning outcomes while helping institutions, groups and individuals better understand how teaching and assessment practices influence student progress.",
+      "SportRa Afrika has been successfully integrated into local Baseball, Softball, and Baseball5 competitions, receiving positive feedback and a promising reception from the sporting community. The platform is helping modernize sports data management by simplifying game scoring, centralizing competition and player statistics, and making match information more accessible to different stakeholders. Its live match updates and automated statistical calculations also provide a more efficient way to follow games and evaluate performance. Beyond its immediate adoption, SportRa Afrika establishes a foundation for more data-driven sports management, improved performance tracking, and informed decision-making. Its modular architecture also provides room for expansion into additional sports, competitions, and advanced analytical capabilities.",
     ],
     techStackDescription:
-      "The platform is built using a modern JavaScript stack designed for performance, scalability, and maintainability. The frontend is developed with React and Vite, enabling fast development workflows and a responsive user experience. On the backend, the system leverages Node.js with Express to handle API services and application logic, while MongoDB provides a flexible document-based database for storing assessment data, user activity, and analytics metrics. Together, this MERN-based architecture supports the gradual evolution of the application from a basic analytics dashboard into a fully featured learning management and analytics platform.",
+      "The platform is built using the MERN stack, complemented by Vite and CSS Modules to support performance, scalability, and maintainability. The frontend is developed with React and Vite, enabling fast development workflows and a responsive, interactive user experience. CSS Modules provide modular, component-scoped styling for better maintainability and consistency across the interface. On the backend, Node.js and Express.js power the server-side application logic and RESTful API services, while MongoDB provides a flexible document-oriented database for managing user accounts, teams, competitions, game records, and sports performance statistics. Together, this technology stack provides a scalable foundation for real-time sports data management, statistical analysis, and future platform enhancements.",
     techStack: [
       { name: "MongoDB", logo: "/images/mongodb.svg" },
       { name: "Express.js", logo: "/images/express.svg" },
