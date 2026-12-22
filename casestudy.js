@@ -943,6 +943,60 @@ const projectData = [
       { name: "CSS3", logo: "/images/css.svg" },
     ],
   },
+  {
+    id: "af-kisumu",
+    title: "Alliance Francaise de Kisumu Integrated Digital Platform",
+    industry: "Education (EdTech)",
+    industryIcon: "school",
+    shortDescription:
+      "A single, secure, and scalable digital ecosystem that unifies Alliance Française de Kisumu's institutional website, Learning Management System (LMS),Registration & Student Management Portal, and Interactive Kiosk System, enabling staff to manage courses, learners, examinations, payments, cultural events, and institutional content from one platform, while giving students, visitors, and partners a seamless, mobile responsive, self-service experience across web and on-site kiosk touchpoints.",
+    video: "/images/af-kisumu-proj-long.mp4",
+    duration: "2 Months",
+    launched: "November 2026",
+    laptopImage: "/images/af-kisumu-laptop.webp",
+    projectOverview:
+      "The goal of this project was to develop a unified, secure, and scalable digital platform for Alliance Française de Kisumu, bringing its institutional website, Learning Management System (LMS), Registration and Student Management Portal, and Interactive Kiosk System into a single digital ecosystem. The platform was designed to streamline institutional operations by providing staff with centralized tools to manage French courses, student registrations, learner records, examinations, payments, cultural events, and website content. It also provides students, visitors, and partners with a seamless, mobile-responsive experience, allowing them to access institutional services and information through both web and on-site kiosk interfaces. The project was developed under Ra'Asis Software, where I worked solo, tripling as the Full-Stack Developer/Engineer, Scrum Master, and DevOps Engineer. My responsibilities covered end-to-end application development, technical implementation, Agile project coordination, sprint planning, deployment, and infrastructure management, ensuring the platform progressed from requirements and design through development and deployment.",
+    features: [
+      "User Authentication & Role-Based Access Control (RBAC)",
+      "Course Catalogue & Online Registration",
+      "Cultural Events, News & Gallery Management",
+      "Learning Management System",
+      "Payment Processing & Tracking",
+      "Examination Management (DELF/DALF Registration)",
+      "Administrative Reporting",
+      "Interactive Kiosk System",
+      "Notifications & Email Communication",
+    ],
+    challenges: [
+      {
+        heading: "Limited Team Capacity and Solo Project Execution",
+        description:
+          "Delivering a multi-component digital platform covering an institutional website, LMS, student management portal, and interactive kiosk system required significant development effort across multiple disciplines. Working independently placed considerable demands on my time and required me to balance full-stack development, project coordination, and DevOps responsibilities. Managing the entire development lifecycle also meant taking on responsibilities that would typically be distributed across a larger team.",
+      },
+    ],
+    solutions: [
+      {
+        heading: "Agile Scrum Approach",
+        description:
+          "I adopted a structured Agile Scrum approach, breaking the project into manageable tasks and prioritizing development through iterative sprints. I maintained ownership of the entire technical lifecycle, from planning and implementation to testing, deployment, and infrastructure management. Although working independently required greater effort, it also reduced coordination overhead, enabled faster decision-making, and provided greater consistency across the platform's different components.",
+      },
+    ],
+    mobileImage: "/images/af-kisumu-mobile.webp",
+    tabletImage: "/images/af-kisumu-tablet.webp",
+    impact: [
+      "The Alliance Française de Kisumu Integrated Digital Platform has been successfully deployed and integrated into the institution's operations, providing a centralized digital ecosystem for managing its website, learning activities, student registrations, examinations, payments, and institutional services. By consolidating these functions into one platform, the solution streamlines administrative workflows, improves access to institutional information and services, and provides students, staff, and visitors with a more convenient digital experience through web and on-site kiosk interfaces. It also establishes a scalable foundation for the institution's continued digital transformation and future service expansion.",
+    ],
+    techStackDescription:
+      "The platform is built using the MERN stack, with Vite and CSS Modules supporting a modular and maintainable frontend architecture. The frontend uses React and Vite to deliver a responsive, interactive user experience across the institutional website, student portal, LMS, and kiosk interface. CSS Modules provide component-scoped styling, helping maintain consistency and simplify interface maintenance. On the backend, Node.js and Express.js handle server-side application logic, API services, and business operations, while MongoDB provides a flexible document-oriented database for managing student records, course information, registrations, examinations, payments, and institutional data. JWT-based authentication secures user sessions and supports controlled access to the platform's different user roles.",
+    techStack: [
+      { name: "MongoDB", logo: "/images/mongodb.svg" },
+      { name: "Express.js", logo: "/images/express.svg" },
+      { name: "React", logo: "/images/react.svg" },
+      { name: "Node.js", logo: "/images/node.svg" },
+      { name: "Vite", logo: "/images/vite.svg" },
+      { name: "CSS3", logo: "/images/css.svg" },
+    ],
+  },
 ];
 
 const populateCaseStudyPage = (projectId) => {
