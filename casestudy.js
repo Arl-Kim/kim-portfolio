@@ -997,6 +997,76 @@ const projectData = [
       { name: "CSS3", logo: "/images/css.svg" },
     ],
   },
+  {
+    id: "lel-technologies",
+    title: "Lel Technologies eCommerce Project",
+    industry: "Computers & Accessories",
+    industryIcon: "devices",
+    shortDescription:
+      "A custom e-commerce platform for Lel Technologies Ltd, a computers and accessories retailer in Nairobi, Kenya. The platform enables customers to browse products, place orders, and choose between delivery and store pickup, with payments handled through M-Pesa Paybill. It also features a secure administration dashboard for managing products, categories, orders, payments, and delivery rates.",
+    video: "/images/lel-technologies-proj-long.mp4",
+    duration: "3 Weeks",
+    launched: "November 2026",
+    laptopImage: "/images/lel-technologies-laptop.webp",
+    projectOverview:
+      "The goal of this project was to develop a modern, scalable e-commerce platform that would establish Lel Technologies' online presence and streamline its product sales and order management processes. The platform provides customers with an intuitive shopping experience, allowing them to explore a product catalogue covering computers, laptops, printers, networking equipment, software, and accessories, and complete purchases through a structured checkout process. The application includes flexible fulfilment options, supporting both delivery and in-store pickup, with delivery charges calculated according to configured delivery zones and product requirements. Customers can place orders and make payments through M-Pesa Paybill, while staff manage payment records and order processing through a secure administrative dashboard. The administration system provides centralized management of products, categories, inventory-related settings, orders, payments, and delivery rates. The platform also incorporates automated email notifications for new orders and customer payment receipts, alongside SEO features to improve product discoverability and online visibility.",
+    features: [
+      "Product Browsing & Filtering",
+      "Cart & Checkout",
+      "Admin User Authentication",
+      "Admin Store Management",
+      "Automated Email Notifications",
+      "Order Tracking",
+      "Invoices & Receipts",
+    ],
+    challenges: [
+      {
+        heading: "Building a Complete E-commerce Workflow",
+        description:
+          "Developing an online store involved more than displaying products and accepting orders. The system needed to coordinate product discovery, shopping cart management, checkout, order creation, fulfilment options, payment recording, and order status updates while maintaining consistency across the entire purchasing process.",
+      },
+      {
+        heading: "Maintaining Accurate Pricing & Delivery Calculations",
+        description:
+          "The platform needed to accommodate different delivery zones, standard delivery charges, and additional fees for bulky products. Ensuring that customers received accurate order totals while preventing client-side price manipulation required careful handling of pricing and checkout calculations.",
+      },
+      {
+        heading: "Handling M-Pesa Payments & Order Reconciliation",
+        description:
+          "The store required M-Pesa Paybill as its payment method, but automated payment integration through Daraja API and Jenga API was delayed & is still awaiting approval. This meant the application needed a reliable way to accommodate manual payment verification and recording while keeping order and payment statuses consistent.",
+      },
+    ],
+    solutions: [
+      {
+        heading: "Integrated E-commerce Architecture",
+        description:
+          "I developed an integrated shopping workflow covering product browsing, product details, cart management, checkout, order creation, and fulfilment. Cart data is maintained using validated and versioned local storage, while checkout totals and delivery charges are calculated and validated on the server to ensure consistency and reliability.",
+      },
+      {
+        heading: "Configurable Delivery & Server-Side Pricing",
+        description:
+          "I implemented configurable delivery zones with independently managed standard and bulky-item delivery rates. The administration dashboard allows staff to update these charges without modifying application code, while server-side calculations ensure that order totals are based on trusted product prices and delivery configurations.",
+      },
+      {
+        heading: "Structured Manual M-Pesa Payment Management",
+        description:
+          "I implemented a manual M-Pesa Paybill payment workflow supported by administrative payment recording as a meanwhile alternative to Daraja & Jenga. Staff can verify customer payments and update the corresponding order records through the dashboard. The system also supports payment receipts for customers, providing a structured process for tracking transactions without relying on an automated payment gateway integration.",
+      },
+    ],
+    mobileImage: "/images/lel-technologies-mobile.webp",
+    tabletImage: "/images/lel-technologies-tablet.webp",
+    impact: [
+      "The project delivered a fully functional online store for Lel Technologies, extending its product catalogue and sales operations into the digital space. Customers can now browse products, place orders, select delivery or store pickup, and pay through M-Pesa Paybill. On the operational side, the centralized administration dashboard simplifies product management, order processing, payment recording, and delivery configuration. Automated email notifications also improve communication between the business and its customers. Overall, the platform provides Lel Technologies with a structured digital sales channel and a scalable foundation for expanding its e-commerce operations.",
+    ],
+    techStackDescription:
+      "The platform is built using Next.js 16 with the App Router, React 19, and TypeScript 5, providing a modern foundation for a performant and maintainable e-commerce application. Next.js handles the application development and build workflow, with Turbopack supporting development. CSS Modules provide component-scoped styling without relying on an external CSS framework. Supabase powers the backend infrastructure, providing PostgreSQL database services, authentication, and file storage for product images. Resend is used through its REST API to handle transactional email notifications, including new-order alerts and customer payment receipts. The application is deployed on Vercel, while M-Pesa Paybill supports customer payments through a manually verified and recorded administrative workflow.",
+    techStack: [
+      { name: "Next.js", logo: "/images/nextjs.svg" },
+      { name: "TypeScript", logo: "/images/typescript.svg" },
+      { name: "CSS Modules", logo: "/images/css.svg" },
+      { name: "PostgreSQL", logo: "/images/postgre_SQL.svg" },
+    ],
+  },
 ];
 
 const populateCaseStudyPage = (projectId) => {
