@@ -1067,6 +1067,76 @@ const projectData = [
       { name: "PostgreSQL", logo: "/images/postgre_SQL.svg" },
     ],
   },
+  {
+    id: "janic-health",
+    title: "Janic Health Supplements eCommerce Project",
+    industry: "Health & Wellness",
+    industryIcon: "relax",
+    shortDescription:
+      "A custom e-commerce platform for Janic Health Supplements, a Kenyan natural wellness and supplements brand, replacing its previous WordPress website. The platform provides a database-driven product catalogue, online shopping and checkout, M-Pesa payment handling, and a secure administration portal for managing products, categories, orders, and customer payments.",
+    video: "/images/janic-health-proj-long.mp4",
+    duration: "1 Month",
+    launched: "August 2026",
+    laptopImage: "/images/janic-health-laptop.webp",
+    projectOverview:
+      "This project was undertaken with the aim of replacing Janic Health Supplements' existing WordPress website with a modern, scalable, and fully customized e-commerce platform tailored to the business's product sales and operational requirements. The platform provides customers with a seamless shopping experience, featuring a dynamic product catalogue, category filtering, search, sorting, pagination, persistent shopping carts, and checkout with delivery or shop pickup options. It also incorporates product-specific SEO, order confirmation, and email notifications to support the customer purchasing journey. A dedicated administration portal enables authorized staff to manage products, categories, product images, orders, and customer payments without requiring code changes or redeployment. The system also incorporates configurable order fulfilment workflows, delivery management, and M-Pesa payment handling, with an automated Daraja STK Push integration developed for activation following Safaricom's Go Live approval. I independently designed and developed the platform as a custom solution, covering application architecture, frontend and backend implementation, database design, security, payment integration, and deployment.",
+    features: [
+      "Product Browsing & Filtering",
+      "Cart & Checkout",
+      "Admin User Authentication",
+      "Admin Store Management",
+      "Automated Email Notifications",
+      "Order Tracking",
+      "Invoices & Receipts",
+    ],
+    challenges: [
+      {
+        heading: "Transitioning from WordPress to a Custom E-commerce Platform",
+        description:
+          "Replacing the existing WordPress website required developing a solution that could support the business's e-commerce operations without depending on conventional CMS plugins and third-party extensions. The new platform needed to provide greater control over functionality, content management, product data, and future customization while maintaining a straightforward administration experience.",
+      },
+      {
+        heading: "Integrating M-Pesa Payments",
+        description:
+          "Implementing a reliable M-Pesa payment workflow presented an integration challenge, particularly because automated Daraja payments required Safaricom's production approval. The platform needed to support the business's existing Till Number payment process while providing an architecture that could accommodate automated payment processing once approval was granted.",
+      },
+      {
+        heading: "Keeping the Storefront Updated After Administrative Changes",
+        description:
+          "Product and category updates made through the administration portal needed to appear on the public storefront without requiring a new deployment. Since the application uses server-side caching for performance, changes also needed to trigger appropriate cache revalidation to prevent customers from seeing outdated catalogue information.",
+      },
+    ],
+    solutions: [
+      {
+        heading: "Custom Next.js E-commerce Architecture",
+        description:
+          "I developed a custom application using Next.js, replacing the previous WordPress implementation with a purpose-built e-commerce solution. The application separates public storefront functionality from administrative operations while providing dedicated interfaces and workflows for customers and staff. This approach provides greater flexibility, control over business logic, and room for future expansion.",
+      },
+      {
+        heading: "Flexible M-Pesa Payment Architecture",
+        description:
+          "I implemented a manual M-Pesa Till Number payment workflow to support transactions while Safaricom's production approval was pending. Customers receive payment instructions after checkout, and administrators verify and record payments through the dashboard. I also developed the Daraja STK Push integration, with a configurable manual-payment mode that keeps automated processing disabled until the required Go Live approval is granted.",
+      },
+      {
+        heading: "Automated Cache Revalidation & Catalogue Updates",
+        description:
+          "I implemented a cache revalidation mechanism that refreshes relevant storefront pages whenever administrators make product or category changes. This ensures that published updates become visible to customers without requiring application redeployment. Periodic revalidation also provides a fallback mechanism for keeping frequently accessed pages up to date while retaining the performance benefits of Next.js caching.",
+      },
+    ],
+    mobileImage: "/images/janic-health.webp",
+    tabletImage: "/images/janic-health.webp",
+    impact: [
+      "The project delivered a fully customized e-commerce platform for Janic Health Supplements, replacing its previous WordPress website with a more flexible and integrated digital sales solution. The business now has a centralized administration portal for managing its product catalogue, categories, customer orders, and payments, while customers can conveniently browse products and place orders online. The platform also establishes a foundation for automated M-Pesa payments through the implemented Daraja integration, which is awaiting Safaricom's production approval. Overall, the solution improves control over the business's online sales operations and provides room for future enhancements as the brand grows.",
+    ],
+    techStackDescription:
+      "The platform is built using Next.js 16 with the App Router, React 19, and TypeScript, providing a modern, type-safe foundation for a scalable e-commerce application. CSS Modules and shared global styles are used for modular, maintainable interface styling. Supabase provides the backend infrastructure through PostgreSQL database services, authentication, and file storage, with Row Level Security enforcing data access policies. Resend handles transactional emails, including order notifications and customer payment instructions. M-Pesa Daraja API provides the integration for STK Push payments, currently awaiting production activation, with an architecture designed to accommodate alternative providers such as IntaSend. The application is deployed on Vercel, with the custom domain managed through Truehost.",
+    techStack: [
+      { name: "Next.js", logo: "/images/nextjs.svg" },
+      { name: "TypeScript", logo: "/images/typescript.svg" },
+      { name: "CSS Modules", logo: "/images/css.svg" },
+      { name: "PostgreSQL", logo: "/images/postgre_SQL.svg" },
+    ],
+  },
 ];
 
 const populateCaseStudyPage = (projectId) => {
